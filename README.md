@@ -1,3 +1,7 @@
+**This project has migrated to [ArcticPlatform](https://github.com/Snowflake-AI-Research/Arctic-Platform), which supports multiple ways of pre- and post-training and inference, capable of using both on-prem and remote gpus.**
+
+----------------------------
+
 [![License Apache 2.0](https://badgen.net/badge/license/apache2.0/blue)](https://github.com/snowflakedb/ArcticTraining/blob/main/LICENSE)
 [![PyPI version](https://badge.fury.io/py/arctic-training.svg)](https://pypi.org/project/arctic-training/)
 
